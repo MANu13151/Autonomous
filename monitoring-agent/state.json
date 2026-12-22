@@ -12,8 +12,7 @@
   "bigtech_india_engineering": {
     "consecutive_failures": 0,
     "items": [
-      "ReliaQuest: Associate Software Engineer | Pimpri-Chinchwad, IN | Date: 2026-12-13 | Apply: https://in.linkedin.com/jobs/view/associate-software-engineer-at-reliaquest-4441295095",
-      "Park Place Technologies: Associate Software Engineer (Direct Contract) | Hyderabad, IN | Date: 2026-12-05 | Apply: https://in.linkedin.com/jobs/view/associate-software-engineer-direct-contract-at-park-place-technologies-4447134146"
+      "ReliaQuest: Associate Software Engineer | Pimpri-Chinchwad, IN | Date: 2026-12-13 | Apply: https://in.linkedin.com/jobs/view/associate-software-engineer-at-reliaquest-4441295095"
     ]
   },
   "india_ios_swift": {
@@ -24,20 +23,19 @@
     ]
   },
   "india_ml_ai_genai": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "items": [
-      "LE030 ABC Fitness Solutions India Private Limited: Junior AI Engineer-1 | Hyderabad, IN | Date: 2026-12-17 | Apply: https://in.jooble.org/jdp/-6004922911494984248"
+      "LE030 ABC Fitness Solutions India Private Limited: Junior AI Engineer-1 | None, IN | Date: 2026-12-15 | Apply: https://www.jobleads.com/in/job/junior-ai-engineer-1--india--ed7b9aaf99c11c3f9fb409963e4442726"
     ]
   },
   "india_python_fastapi": {
     "consecutive_failures": 0,
     "items": [
       "Seawind Solution: Python Developer - Fresher to Experience | None, IN | Date: None | Apply: https://talynce.com/jobs/657ddca1-8853-42ce-8e0e-70989ac99af7",
-      "GIST Management Solutions: Hiring Python Developer Freshers | Immediate Joiners | Entry-Level IT | None, IN | Date: 2026-11-29 | Apply: https://www.shine.com/jobs/hiring-python-developer-freshers-immediate-joiners-entry-level-it/gist-management-solutions/20165500",
-      "Medi Nex Workforce: Python Developer | Entry Level | Fresher Internship (Python, Flask, PostgreSQL) | None, None \ud83c\udfe0 Remote | Date: 2026-12-11 | Apply: https://www.jobleads.com/in/job/python-developer-entry-level-fresher-internship-python-flask-postgresql--india--e0e16f89431fe6a08baf81eacd216c31d",
+      "Medi Nex Workforce: Python Developer | Entry Level | Fresher Internship (Python, Flask, PostgreSQL) | None, None \ud83c\udfe0 Remote | Date: 2026-12-10 | Apply: https://www.jobleads.com/in/job/python-developer-entry-level-fresher-internship-python-flask-postgresql--india--e0e16f89431fe6a08baf81eacd216c31d",
       "Training Basket: Junior Python Developer Noida (India) | Noida, IN | Date: None | Apply: https://www.shine.com/jobs/junior-python-developer-noida-india/training-basket/20057213",
-      "Darwin Labs Pvt Ltd: Python Developer for Darwin Labs | Gurugram, IN | Date: None | Apply: https://in.linkedin.com/jobs/view/python-developer-for-darwin-labs-at-darwin-labs-pvt-ltd-4369633525",
-      "Spero: Junior PythonDjango Developer \u2013 DevOps | Pune, IN | Date: 2026-12-01 | Apply: https://in.talent.com/view?id=646129260086430226"
+      "GIST Management Solutions: Hiring Python Developer Freshers | Immediate Joiners | Entry-Level IT | None, IN | Date: 2026-11-28 | Apply: https://www.shine.com/jobs/hiring-python-developer-freshers-immediate-joiners-entry-level-it/gist-management-solutions/20165500",
+      "Spero: Junior PythonDjango Developer \u2013 DevOps | Pune, IN | Date: 2026-11-30 | Apply: https://in.talent.com/view?id=646129260086430226"
     ]
   },
   "india_sde_entry": {
@@ -49,7 +47,7 @@
     "items": []
   },
   "remote_worldwide_ios": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "items": []
   },
   "remote_worldwide_sde": {
